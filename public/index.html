@@ -1,0 +1,23 @@
+<html>
+  <head>
+	<meta charset="UTF-8">
+	<title>Wordle용 5글자 영단어 검색기</title>
+	<link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+	<h2>🔤 Wordle용 5글자 영단어 검색기</h2>
+	<form id="searchForm">
+	  <label>패턴 (모르는 단어는 ?로 표기)</label>
+	  <input type="text" id="pattern" maxlength="5" placeholder="e.g. a??l?" required />
+	  <label>?에 들어갈 후보 리스트</label>
+	  <input type="text" id="includes" placeholder="e.g. pe" />
+	  <label>제외할 알파벳 리스트</label>
+	  <input type="text" id="excludes" placeholder="e.g. rst">
+	  <button type="submit">Search</button>
+	</form>
+
+	<div id="results"></div>
+	<canvas id="starCanvas"></canvas>
+	<script src="script.js"></script>
+  </body>
+</html>
